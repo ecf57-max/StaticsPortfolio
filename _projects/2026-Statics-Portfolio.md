@@ -7,13 +7,13 @@ featured: true   # change to true to always show this project on your home page
 image: /assets/images/Elizabeth-on-bridge.png
 imagealt: Elizabeth on bridge
 ---
+Caption:
 This is me working on a bridge with Engineers in Action this summer!
----
 
 > 📄 **Example page.** Replace all of it with your own project. The Latin text below is
 > filler, here to show what a finished page looks like.
 
-**Collaboration Disclosure**
+>**Collaboration Disclosure**
 I collaboarated on this with two classmates. I also had to ask ChatGPT for help because I had issues setting up my site. We used the ed discussion responses a lot to figure out how to go about solving the problem. I also used help that my TA gave in class to figure out how to complete this project. 
 
 
