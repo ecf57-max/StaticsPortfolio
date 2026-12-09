@@ -20,6 +20,8 @@ This bridge was designed for an Ithaca community, to fit the constraints of bein
 ### Initial Geometric Sketches
 Given instruction from TA for overall design and then looked at a friend's design as well. 
 
+image: /assets/images/First.jpeg
+
 # I'm sorry, I didn't have time to finish the method of joints, so I just used the information that I had and went from there. I one thousand percent know that this will lose points, I just didn't have time to do this. I worked to do it correctly but I'm not sure if it ended up being correct.
 
 ## Collaboration Disclosure
