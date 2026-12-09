@@ -13,10 +13,10 @@ This is me working on a bridge with Engineers in Action this summer!
 > 📄 **Example page.** Replace all of it with your own project. The Latin text below is
 > filler, here to show what a finished page looks like.
 
->**Collaboration Disclosure**
-I collaboarated on this with two classmates. I also had to ask ChatGPT for help because I had issues setting up my site. We used the ed discussion responses a lot to figure out how to go about solving the problem. I also used help that my TA gave in class to figure out how to complete this project. 
+> **Collaboration Disclosure**
+> I collaboarated on this with two classmates. I also had to ask ChatGPT for help because I had issues setting up my site. We used the ed discussion responses a lot to figure out how to go about solving the problem. I also used help that my TA gave in class to figure out how to complete this project. 
 
-###Executive Summary
+### Executive Summary
 This bridge was designed for an Ithaca community, to fit the constraints of being 12m long, between 2 and 3m tall, and holding a distributed 30kN load. With guidance from my TA and work with peers, the design shown as a rough initial sketch below was chosen. 
 
 
