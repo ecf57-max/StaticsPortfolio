@@ -16,7 +16,7 @@ This is me working on a bridge with Engineers in Action this summer!
 >**Collaboration Disclosure**
 I collaboarated on this with two classmates. I also had to ask ChatGPT for help because I had issues setting up my site. We used the ed discussion responses a lot to figure out how to go about solving the problem. I also used help that my TA gave in class to figure out how to complete this project. 
 
-
+###Executive Summary
 
 
 
