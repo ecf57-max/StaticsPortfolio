@@ -21,7 +21,9 @@ This bridge was designed for an Ithaca community, to fit the constraints of bein
 Given instruction from TA for overall design and then looked at a friend's design as well. 
 
 <img src="{{ "/assets/images/First.jpeg" | relative_url }}">
-
+<img src="{{ "/assets/images/Second.jpeg" | relative_url }}">
+<img src="{{ "/assets/images/Third.jpeg" | relative_url }}">
+<img src="{{ "/assets/images/Fourth.jpeg" | relative_url }}">
 # I'm sorry, I didn't have time to finish the method of joints, so I just used the information that I had and went from there. I one thousand percent know that this will lose points, I just didn't have time to do this. I worked to do it correctly but I'm not sure if it ended up being correct.
 
 ## Collaboration Disclosure
