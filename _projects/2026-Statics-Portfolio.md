@@ -1,10 +1,8 @@
 ---
 layout: project
 title: Statics Bridge Portfolio
-description: Class project with Graphs
+description: Bridge Design and Analysis
 technologies:
-  - MATLAB
-  - Python
 featured: true   # change to true to always show this project on your home page
 image: /assets/images/function-graph.png
 imagealt: Line plot titled "Analysis of Standard Functions" showing sin(x), cos(x) and 0.1*tan(x) for x from 0 to 10
@@ -12,6 +10,10 @@ imagealt: Line plot titled "Analysis of Standard Functions" showing sin(x), cos(
 
 > 📄 **Example page.** Replace all of it with your own project. The Latin text below is
 > filler, here to show what a finished page looks like.
+
+**Collaboration Disclosure**
+I collaboarated on this with two classmates. I also had to ask ChatGPT for help because I had issues setting up my site. We used the ed discussion responses a lot to figure out how to go about solving the problem. I also used help that my TA gave in class to figure out how to complete this project. 
+
 
 As part of a class project...Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nec accumsan leo. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Aenean faucibus luctus est, sed bibendum tellus. Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
 
