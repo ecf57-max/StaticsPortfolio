@@ -5,7 +5,9 @@ description: Bridge Design and Analysis
 technologies:
 featured: true   # change to true to always show this project on your home page
 image: /assets/images/Elizabeth-on-bridge.png
-imagealt: Line plot titled "Analysis of Standard Functions" showing sin(x), cos(x) and 0.1*tan(x) for x from 0 to 10
+imagealt: Elizabeth on bridge
+---
+This is me working on a bridge with Engineers in Action this summer!
 ---
 
 > 📄 **Example page.** Replace all of it with your own project. The Latin text below is
