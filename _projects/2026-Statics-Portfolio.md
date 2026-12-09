@@ -18,7 +18,7 @@ This is me working on a bridge with Engineers in Action this summer!
 This bridge was designed for an Ithaca community, to fit the constraints of being 12m long, between 2 and 3m tall, and holding a distributed 30kN load. With guidance from my TA and work with peers, the design shown as a rough initial sketch below was chosen. This is a type of bridge that is wuite common and was recommended, thus it was chosen for this design. The different components are conveniently sized so that they are easy to measure for construction. 
 
 ### Initial Geometric Sketches
-insert image here
+Given instruction from TA for overall design and then looked at a friend's design as well. 
 
 # I'm sorry, I didn't have time to finish the method of joints, so I just used the information that I had and went from there. I one thousand percent know that this will lose points, I just didn't have time to do this. I worked to do it correctly but I'm not sure if it ended up being correct.
 
