@@ -28,7 +28,9 @@ On this part I worked a lot with peers and used the textbook to help. My peers h
 insert images here
 
 ### Material Justification
-As mentioned by my TA and in my materials class, steel is a very common material to build with. My TA recommended comparing Structural Steel and Titanium, and this is what my classmates suggested to me as well. Looking at the data tables provided in the textbook, Structural Steel has a yield strength of 250 MPa in tension whereas titanium has one of 830 MPa in tension. Looking only at these material strengths it would seem obvious to use the titanium, but the key that my TA mentioned was the cost behind titanium, which leads to steel being the better option for construction purposes (TA in Discussion). 
+My TA said to use steel so that is what I did for this. I ran out of time for overlal materials justification. 
+
+As mentioned by my TA and in my materials class, steel is a very common material to build with. Basic choices for this bridge would be some metal or some alloy. My TA recommended comparing Structural Steel and Titanium, and this is what my classmates suggested to me as well. Looking at the data tables provided in the textbook, Structural Steel has a yield strength of 250 MPa in tension whereas titanium has one of 830 MPa in tension. Looking only at these material strengths it would seem obvious to use the titanium, but the key that my TA mentioned was the cost behind titanium, which leads to steel being the better option for construction purposes (TA in Discussion). 
 
 ### Cross Section Area Selection
 For overall area determination of the cross section, this is found by using the factor of safety, maximum force applied on the beams, and then the yield stress of the material chosen. 
@@ -38,10 +40,3 @@ insert image here
 ### Vertical Deflection if time permits
 
 ### Total Structural Mass Calculations
-
-
-
-
-Aenean tincidunt aliquam arcu, in euismod dui dapibus eu. In placerat, mi et ultrices consequat, quam ligula cursus mauris, in semper neque nibh at est. Maecenas hendrerit dignissim porta. Phasellus nec fringilla dolor. Etiam efficitur nisi sit amet velit pharetra feugiat. Etiam ultrices turpis at leo semper, eleifend scelerisque neque malesuada. Aliquam molestie congue rhoncus. Donec blandit neque dolor, nec tristique mi pretium ac. Mauris tincidunt ullamcorper magna, nec pellentesque mi sagittis quis.
-
-
