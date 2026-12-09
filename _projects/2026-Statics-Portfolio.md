@@ -50,3 +50,6 @@ I'm sorry I ran out of time for this
 
 ### Total Structural Mass Calculations
 I'm sorry I ran out of time for this
+
+### Conclusion
+I know that this doesn't meet a lot of the requirements for the portfolio. I completely understand this and am not expecting a good grade at all - However, if this means that I automatically fail the class, please let me know if there is anything that I can do to make up for this. 
