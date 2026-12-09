@@ -24,7 +24,7 @@ insert image here
 insert images here
 
 ### Material Justification
-As mentioned by my TA and in my materials class, steel is a very common material to build with. 
+As mentioned by my TA and in my materials class, steel is a very common material to build with. My TA recommended comparing Structural Steel and Titanium, and this is what my classmates suggested to me as well. Looking at the data tables provided in the textbook, Structural Steel has a yield strength of 250 MPa in tension whereas titanium has one of 830 MPa in tension. Looking only at these material strengths it would seem obvious to use the titanium, but the key that my TA mentioned was the cost behind titanium, which leads to steel being the better option for construction purposes (TA in Discussion).  
 
 
 
