@@ -17,6 +17,14 @@ This is me working on a bridge with Engineers in Action this summer!
 ### Executive Summary
 This bridge was designed for an Ithaca community, to fit the constraints of being 12m long, between 2 and 3m tall, and holding a distributed 30kN load. With guidance from my TA and work with peers, the design shown as a rough initial sketch below was chosen. This is a type of bridge that is wuite common and was recommended, thus it was chosen for this design. The different components are conveniently sized so that they are easy to measure for construction. 
 
+### Initial Geometric Sketches
+insert image here
+
+### Free Body Diagrams and Method of Joints Calculations
+insert images here
+
+### Material Justification
+As mentioned by my TA and in my materials class, steel is a very common material to build with. 
 
 
 
